@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--
+  ============================================================
+  HƯỚNG DẪN TÙY CHỈNH NHANH
+  1. Tìm & thay toàn bộ "[TÊN KÊNH]" bằng tên kênh của bạn.
+  2. Thay "https://tenkenh.vn/" bằng tên miền thật (canonical, OG).
+  3. Sửa đối tượng CONFIG trong thẻ <script> cuối trang:
+     số Zalo, link Facebook/YouTube, tài khoản ngân hàng, endpoint nhận đơn.
+  4. Thay data-yt="VIDEO_ID_..." trong mục Hướng dẫn bằng ID Shorts thật
+     (ví dụ link youtube.com/shorts/AbCdEfGhIjK  ->  ID = AbCdEfGhIjK).
+  ============================================================
+-->
+<title>[TÊN KÊNH] – Học giải Rubik qua video ngắn & Shop Rubik chính hãng</title>
+<meta name="description" content="Học giải Rubik 3x3 từ con số 0 trong 7 ngày qua video YouTube Shorts tiếng Việt: phương pháp người mới, 4LLL, CFOP. Shop Rubik nam châm QiYi, MoYu, GAN – giao toàn quốc, COD.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#E53935">
+<link rel="canonical" href="https://tenkenh.vn/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="[TÊN KÊNH]">
+<meta property="og:title" content="[TÊN KÊNH] – Học giải Rubik trong 7 ngày">
+<meta property="og:description" content="Video hướng dẫn giải Rubik ngắn gọn, dễ hiểu + Shop Rubik nam châm cho người mới và speedcuber.">
+<meta property="og:url" content="https://tenkenh.vn/">
+<meta property="og:image" content="https://tenkenh.vn/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%231B1B2F'/%3E%3Crect x='2' y='2' width='8' height='8' rx='2' fill='%23E53935'/%3E%3Crect x='11' y='2' width='8' height='8' rx='2' fill='%23FDD835'/%3E%3Crect x='20' y='2' width='8' height='8' rx='2' fill='%2343A047'/%3E%3Crect x='2' y='11' width='8' height='8' rx='2' fill='%231E88E5'/%3E%3Crect x='11' y='11' width='8' height='8' rx='2' fill='%23fff'/%3E%3Crect x='20' y='11' width='8' height='8' rx='2' fill='%23FB8C00'/%3E%3Crect x='2' y='20' width='8' height='8' rx='2' fill='%23FDD835'/%3E%3Crect x='11' y='20' width='8' height='8' rx='2' fill='%2343A047'/%3E%3Crect x='20' y='20' width='8' height='8' rx='2' fill='%23E53935'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tenkenh.vn/#org",
+      "name": "[TÊN KÊNH]",
+      "url": "https://tenkenh.vn/",
+      "logo": "https://tenkenh.vn/logo.png",
+      "sameAs": ["https://youtube.com/@tenkenh", "https://facebook.com/tenkenh"],
+      "address": { "@type": "PostalAddress", "addressLocality": "TP. Hồ Chí Minh", "addressCountry": "VN" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tenkenh.vn/#website",
+      "url": "https://tenkenh.vn/",
+      "name": "[TÊN KÊNH]",
+      "inLanguage": "vi-VN",
+      "publisher": { "@id": "https://tenkenh.vn/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Người mới nên mua Rubik nào?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nên chọn Rubik 3x3 có nam châm như QiYi MS 3x3 hoặc MoYu RS3M V5: xoay êm, ít kẹt, giá dưới 150.000đ." } },
+        { "@type": "Question", "name": "Bao lâu thì giải được Rubik 3x3?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Học theo phương pháp 7 bước, mỗi ngày 15 phút, phần lớn người mới giải được trong 5–7 ngày." } },
+        { "@type": "Question", "name": "Shop có giao hàng COD không?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Có. Shop giao toàn quốc, hỗ trợ thanh toán khi nhận hàng (COD) hoặc chuyển khoản. Miễn phí ship cho đơn từ 299.000đ." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --red:#E53935;--orange:#FB8C00;--yellow:#FDD835;--green:#43A047;--blue:#1E88E5;--white:#fff;
+  --ink:#1B1B2F;--muted:#55566b;--line:#ECE6D8;--bg:#FFFBF2;--card:#fff;
+  --radius:18px;--radius-sm:12px;--shadow:0 6px 22px rgba(27,27,47,.08);--shadow-lg:0 14px 40px rgba(27,27,47,.16);
+  --rainbow:linear-gradient(90deg,var(--red) 0 16.6%,var(--orange) 0 33.3%,var(--yellow) 0 50%,var(--green) 0 66.6%,var(--blue) 0 83.3%,#fff 0);
+  --header-h:60px;--bottom-h:64px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);padding-bottom:calc(var(--bottom-h) + env(safe-area-inset-bottom))}
+img,svg{display:block;max-width:100%}
+a{color:var(--blue)}
+h1,h2,h3{line-height:1.25;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,6vw,3rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.4rem,4.5vw,2.1rem);letter-spacing:-.01em}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+code,.alg{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:100}
+.skip-link:focus{left:8px}
+.container{width:min(1140px,100% - 2rem);margin-inline:auto}
+.section{padding:2.5rem 0}
+.section-title{display:flex;align-items:center;gap:.6rem}
+.section-title::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;background:conic-gradient(var(--red) 0 25%,var(--yellow) 0 50%,var(--green) 0 75%,var(--blue) 0)}
+.lead{font-size:1.08rem;color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:46px;padding:.7rem 1.25rem;border-radius:999px;border:2px solid transparent;font-weight:800;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;line-height:1.2;text-align:center}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 4px 0 #b71c1c}
+.btn-yellow{background:var(--yellow);color:var(--ink);box-shadow:0 4px 0 #c9a800}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 4px 0 #1259a3}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 4px 0 #2b7a2f}
+.btn-ghost{background:#fff;border-color:var(--ink);color:var(--ink)}
+.btn-sm{min-height:40px;padding:.45rem .9rem;font-size:.92rem}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.6;cursor:not-allowed}
+.icon-btn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;border:0;background:transparent;cursor:pointer;position:relative}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:var(--rainbow)}
+.header-inner{display:flex;align-items:center;gap:1rem;height:var(--header-h)}
+.logo{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--ink);font-weight:900;font-size:1.1rem;margin-right:auto}
+.logo svg{width:34px;height:34px}
+.main-nav{display:none}
+.main-nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:.45rem .8rem;border-radius:999px}
+.main-nav a[aria-current="page"]{background:var(--ink);color:#fff}
+.main-nav a:hover:not([aria-current="page"]){background:#f3eee2}
+.cart-count{position:absolute;top:2px;right:0;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;display:grid;place-items:center}
+.cart-count[data-zero="true"]{display:none}
+
+/* ---------- Bottom nav (mobile) ---------- */
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 20px rgba(0,0,0,.05)}
+.bottom-nav a,.bottom-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:var(--bottom-h);font-size:.72rem;font-weight:700;color:var(--muted);text-decoration:none;background:none;border:0;cursor:pointer;position:relative}
+.bottom-nav svg{width:24px;height:24px}
+.bottom-nav [aria-current="page"]{color:var(--red)}
+.bottom-nav .cart-count{top:6px;right:calc(50% - 22px)}
+
+/* ---------- Pages (router) ---------- */
+.js .page{display:none}
+.js .page.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:2.2rem 0 2.6rem;background:
+  radial-gradient(circle at 10% 15%,rgba(253,216,53,.45) 0 120px,transparent 121px),
+  radial-gradient(circle at 92% 20%,rgba(30,136,229,.25) 0 90px,transparent 91px),
+  radial-gradient(circle at 85% 95%,rgba(229,57,53,.2) 0 130px,transparent 131px),var(--bg)}
+.hero-grid{display:grid;gap:1.5rem;align-items:center}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:.25rem .8rem;font-weight:800;font-size:.85rem;margin-bottom:1rem}
+.hero h1 .hl{background:linear-gradient(transparent 60%,var(--yellow) 60%);padding:0 .1em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.hero-cta .btn{flex:1 1 180px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem}
+.stat{background:#fff;border-radius:var(--radius-sm);padding:.7rem .5rem;text-align:center;box-shadow:var(--shadow);border-top:4px solid var(--c,var(--red))}
+.stat b{display:block;font-size:1.2rem}
+.stat span{font-size:.78rem;color:var(--muted)}
+.hero-art{position:relative;max-width:340px;margin:0 auto;width:80%}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 20px 30px rgba(27,27,47,.25));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(-3deg)}}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin-top:1.25rem}
+.trust div{display:flex;gap:.5rem;align-items:center;background:#fff;border-radius:12px;padding:.6rem .7rem;font-size:.86rem;font-weight:700;box-shadow:var(--shadow)}
+
+/* ---------- Cards ---------- */
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.25rem}
+.level-cards{display:grid;gap:1rem}
+.level-card{display:block;text-decoration:none;color:inherit;border-left:8px solid var(--c);transition:transform .15s}
+.level-card:hover{transform:translateY(-3px)}
+.level-card .tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--c);color:#fff;border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem}
+.level-card.yellow .tag{color:var(--ink)}
+
+/* ---------- Products ---------- */
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.product{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;position:relative}
+.product-img{aspect-ratio:1;display:grid;place-items:center;padding:12%;background:radial-gradient(circle at 50% 40%,#fff 0 30%,var(--tint,#FFF3C4) 100%)}
+.product-img svg{width:100%;height:auto;transition:transform .3s}
+.product:hover .product-img svg{transform:rotate(-6deg) scale(1.05)}
+.badge{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;padding:.2rem .55rem;border-radius:999px}
+.badge.blue{background:var(--blue)}.badge.green{background:var(--green)}.badge.dark{background:var(--ink)}
+.product-body{padding:.8rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.product-meta{font-size:.75rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.product h3{font-size:.98rem;margin:0}
+.product p{font-size:.84rem;color:var(--muted);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.price{display:flex;align-items:baseline;gap:.4rem;flex-wrap:wrap;margin-top:auto}
+.price b{font-size:1.1rem;color:var(--red)}
+.price s{font-size:.82rem;color:var(--muted)}
+.product-actions{display:grid;gap:.45rem;padding:0 .8rem .8rem}
+
+/* ---------- Lead form ---------- */
+.lead-box{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:24px;padding:1.6rem 1.25rem}
+.lead-box::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--rainbow)}
+.lead-box h2{color:#fff}
+.lead-box .muted{color:#c9c9d8}
+.lead-box ul{padding-left:1.1rem;margin:0 0 1rem}
+.form-row{display:grid;gap:.6rem}
+.input,select.input,textarea.input{width:100%;min-height:48px;padding:.7rem .9rem;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.input:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(30,136,229,.2)}
+.input[aria-invalid="true"]{border-color:var(--red)}
+label{font-weight:700;font-size:.92rem;display:block;margin-bottom:.3rem}
+.field{margin-bottom:.85rem}
+.field small.err{display:none;color:var(--red);font-weight:700;margin-top:.25rem}
+.field.has-err small.err{display:block}
+.form-msg{margin-top:.75rem;font-weight:700}
+.form-msg.ok{color:#9ee6a2}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* ---------- Lessons ---------- */
+.tabs{display:flex;gap:.5rem;overflow-x:auto;padding:.25rem 0 .75rem;scrollbar-width:none;position:sticky;top:calc(var(--header-h) + 4px);z-index:5;background:var(--bg)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:.5rem 1rem;font-weight:800;cursor:pointer;min-height:44px}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.notation{margin-bottom:1.5rem}
+.notation summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.notation summary::-webkit-details-marker{display:none}
+.notation summary::after{content:"＋";font-size:1.3rem}
+.notation[open] summary::after{content:"－"}
+.notation-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin-top:1rem}
+.notation-grid div{background:var(--bg);border-radius:10px;padding:.5rem .7rem;font-size:.9rem}
+.notation-grid code{font-weight:800;color:var(--blue);font-size:1rem}
+.lesson{background:#fff;border-radius:24px;box-shadow:var(--shadow);margin-bottom:1.75rem;overflow:hidden;scroll-margin-top:calc(var(--header-h) + 70px)}
+.lesson-head{padding:1.25rem 1.25rem .5rem;border-top:8px solid var(--c)}
+.level-badge{display:inline-block;background:var(--c);color:#fff;font-weight:800;font-size:.8rem;padding:.2rem .7rem;border-radius:999px;margin-bottom:.5rem}
+.lesson[data-level="nguoi-moi"]{--c:var(--green)}
+.lesson[data-level="trung-cap"]{--c:var(--orange)}
+.lesson[data-level="cfop"]{--c:var(--blue)}
+.lesson-meta{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+.lesson-body{display:grid;gap:1.25rem;padding:0 1.25rem 1.25rem}
+.short{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;box-shadow:var(--shadow-lg)}
+.short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.short-facade{position:absolute;inset:0;width:100%;border:0;cursor:pointer;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;padding:1rem;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.75)),var(--thumb,linear-gradient(160deg,var(--red),var(--orange) 40%,var(--yellow)))}
+.short-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.short-facade > *:not(img){position:relative;z-index:1}
+.play{position:absolute!important;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(255,0,0,.92);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.play::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:5px}
+.short-facade .yt-label{font-size:.75rem;font-weight:800;background:rgba(0,0,0,.55);padding:.15rem .5rem;border-radius:6px;margin-bottom:.35rem}
+.short-facade strong{font-size:1rem;line-height:1.3}
+.short-note{position:absolute;inset:auto .75rem .75rem;z-index:2;background:#fff;color:var(--ink);border-radius:10px;padding:.6rem;font-size:.82rem;font-weight:600}
+.steps{list-style:none;padding:0;margin:0;counter-reset:step}
+.steps > li{position:relative;padding:0 0 1.1rem 3rem;counter-increment:step}
+.steps > li::before{content:counter(step);position:absolute;left:0;top:0;width:2.1rem;height:2.1rem;border-radius:9px;display:grid;place-items:center;font-weight:900;color:#fff;background:var(--c)}
+.steps > li::after{content:"";position:absolute;left:1.02rem;top:2.3rem;bottom:.2rem;width:3px;background:var(--line);border-radius:3px}
+.steps > li:last-child::after{display:none}
+.steps h3{margin:.25rem 0 .35rem;font-size:1.02rem}
+.steps p{margin:0 0 .5rem;font-size:.95rem}
+.alg{display:inline-block;background:var(--ink);color:var(--yellow);font-weight:700;padding:.3rem .65rem;border-radius:8px;font-size:.95rem;letter-spacing:.03em;word-spacing:.2em;margin:.1rem 0}
+.alg-list{list-style:none;padding:0;margin:.4rem 0 .6rem;display:grid;gap:.45rem}
+.alg-list li{background:var(--bg);border-radius:10px;padding:.5rem .7rem;font-size:.9rem}
+.alg-list li b{display:block}
+.tip{background:#FFF7D1;border-left:5px solid var(--yellow);border-radius:10px;padding:.65rem .85rem;font-size:.9rem;margin:.5rem 0}
+.fit-box{margin:0 1.25rem 1.25rem;padding:1rem;border-radius:18px;background:linear-gradient(135deg,#FFF3C4,#FFE0E0);border:2px dashed var(--ink)}
+.fit-box h3{margin-bottom:.75rem}
+.fit-list{display:grid;gap:.6rem}
+.fit-item{display:grid;grid-template-columns:64px 1fr;gap:.75rem;align-items:center;background:#fff;border-radius:14px;padding:.6rem}
+.fit-item .thumb{width:64px;height:64px;border-radius:12px;display:grid;place-items:center;padding:6px;background:var(--tint,#FFF3C4)}
+.fit-item h4{margin:0;font-size:.95rem}
+.fit-item .why{font-size:.8rem;color:var(--muted);margin:.1rem 0 .35rem}
+.fit-item .row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.fit-item .row b{color:var(--red)}
+
+/* ---------- Shop ---------- */
+.shop-layout{display:grid;gap:1rem}
+.filters{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow)}
+.filters summary{padding:1rem 1.1rem;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary::after{content:"▾";transition:transform .2s}
+.filters[open] summary::after{transform:rotate(180deg)}
+.filters-body{padding:0 1.1rem 1.1rem}
+.filters fieldset{border:0;padding:0;margin:0 0 1rem}
+.filters legend{font-weight:800;margin-bottom:.45rem;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:40px;padding:.35rem .85rem;border-radius:999px;border:2px solid var(--line);font-weight:700;font-size:.9rem;background:#fff;transition:.15s}
+.chip input:checked + span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip input:focus-visible + span{outline:3px solid var(--blue);outline-offset:2px}
+.shop-toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:.9rem}
+.shop-toolbar .input{width:auto;flex:1 1 180px;min-height:44px}
+.result-count{font-weight:700;color:var(--muted);font-size:.92rem}
+.empty{text-align:center;padding:2rem 1rem}
+
+/* ---------- Cart drawer ---------- */
+.overlay{position:fixed;inset:0;background:rgba(27,27,47,.5);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
+.overlay.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#fff;z-index:70;transform:translateX(100%);transition:transform .25s ease;display:flex;flex-direction:column;box-shadow:var(--shadow-lg)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.1rem;border-bottom:1px solid var(--line)}
+.drawer-head h2{font-size:1.25rem;margin:0}
+.drawer-body{flex:1;overflow:auto;padding:1rem 1.1rem}
+.drawer-foot{border-top:1px solid var(--line);padding:1rem 1.1rem calc(1rem + env(safe-area-inset-bottom));background:#fffdf8}
+.cart-item{display:grid;grid-template-columns:60px 1fr auto;gap:.7rem;align-items:center;padding:.7rem 0;border-bottom:1px dashed var(--line)}
+.cart-item .thumb{width:60px;height:60px;border-radius:12px;padding:6px;background:var(--tint,#FFF3C4)}
+.cart-item h3{font-size:.92rem;margin:0 0 .2rem}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--line);border-radius:999px;overflow:hidden}
+.qty button{width:34px;height:34px;border:0;background:#fff;font-weight:900;cursor:pointer;font-size:1.05rem}
+.qty span{min-width:28px;text-align:center;font-weight:800}
+.remove{border:0;background:none;color:var(--muted);cursor:pointer;font-size:.8rem;text-decoration:underline;padding:.25rem}
+.sum-row{display:flex;justify-content:space-between;margin:.25rem 0;font-size:.95rem}
+.sum-row.total{font-size:1.15rem;font-weight:900;margin-top:.5rem}
+.sum-row.total span:last-child{color:var(--red)}
+.freeship{font-size:.85rem;background:#E8F5E9;color:#1b5e20;border-radius:10px;padding:.5rem .7rem;margin-bottom:.6rem;font-weight:700}
+.freeship .bar{height:6px;background:#c8e6c9;border-radius:6px;margin-top:.35rem;overflow:hidden}
+.freeship .bar i{display:block;height:100%;background:var(--green);border-radius:6px}
+.coupon{display:flex;gap:.5rem;margin:.6rem 0}
+.coupon .input{min-height:42px;flex:1;min-width:0}
+.coupon .btn{white-space:nowrap;flex:none}
+
+/* ---------- Dialog ---------- */
+dialog{border:0;padding:0;border-radius:22px;width:min(560px,100% - 1rem);max-height:calc(100dvh - 1rem);box-shadow:var(--shadow-lg);color:var(--ink)}
+dialog::backdrop{background:rgba(27,27,47,.55)}
+.dialog-inner{padding:1.25rem;overflow:auto;max-height:calc(100dvh - 1rem)}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.75rem}
+.dialog-head h2{margin:0;font-size:1.3rem}
+.order-summary{background:var(--bg);border-radius:14px;padding:.8rem 1rem;margin-bottom:1rem;font-size:.92rem}
+.order-summary ul{list-style:none;margin:0 0 .5rem;padding:0}
+.order-summary li{display:flex;justify-content:space-between;gap:1rem;padding:.2rem 0}
+.pay-options{display:grid;gap:.5rem}
+.pay-option{display:flex;gap:.7rem;align-items:flex-start;border:2px solid var(--line);border-radius:14px;padding:.75rem .9rem;cursor:pointer;font-weight:600}
+.pay-option input{margin-top:.3rem;accent-color:var(--red);width:18px;height:18px}
+.pay-option:has(input:checked){border-color:var(--ink);background:#FFFBEA}
+.pay-option small{display:block;font-weight:500;color:var(--muted)}
+.bank-box{background:#E3F2FD;border-radius:14px;padding:.8rem 1rem;margin-top:.6rem;font-size:.9rem}
+.bank-box img{width:220px;max-width:100%;margin:.6rem auto 0;border-radius:10px;background:#fff}
+.success-icon{width:72px;height:72px;margin:0 auto 1rem;border-radius:50%;background:var(--green);display:grid;place-items:center;color:#fff;font-size:2.2rem}
+.order-code{display:inline-block;font-family:ui-monospace,Consolas,monospace;font-weight:900;font-size:1.2rem;background:var(--yellow);padding:.2rem .7rem;border-radius:8px}
+
+/* ---------- About / contact ---------- */
+.about-grid,.contact-grid{display:grid;gap:1rem}
+.value-list{display:grid;gap:.8rem}
+.value{display:flex;gap:.8rem;align-items:flex-start}
+.value .ico{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:var(--c)}
+.contact-card{display:flex;gap:.9rem;align-items:center;text-decoration:none;color:var(--ink);border-left:8px solid var(--c);transition:transform .15s}
+.contact-card:hover{transform:translateX(4px)}
+.contact-card .ico{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:1.05rem;background:var(--c)}
+.contact-card b{display:block}
+.contact-card span{font-size:.88rem;color:var(--muted)}
+.faq details{background:#fff;border-radius:14px;box-shadow:var(--shadow);margin-bottom:.6rem;padding:.9rem 1rem}
+.faq summary{font-weight:800;cursor:pointer}
+.faq details p{margin:.6rem 0 0;color:var(--muted)}
+.cta-band{background:var(--red);color:#fff;border-radius:24px;padding:1.5rem;display:grid;gap:1rem;align-items:center}
+.cta-band h2{color:#fff;margin:0}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--ink);color:#d6d6e4;padding:2.5rem 0 1.5rem;margin-top:2rem;position:relative}
+.site-footer::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--rainbow)}
+.footer-grid{display:grid;gap:1.5rem}
+.site-footer h2{font-size:1rem;color:#fff}
+.site-footer a{color:#fff;text-decoration:none}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.copyright{border-top:1px solid #34344d;margin-top:1.5rem;padding-top:1rem;font-size:.85rem;color:#9a9ab0}
+
+/* ---------- Toast ---------- */
+.toast{position:fixed;left:50%;bottom:calc(var(--bottom-h) + 16px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.75rem 1.1rem;border-radius:999px;font-weight:700;z-index:90;opacity:0;pointer-events:none;transition:.25s;max-width:calc(100% - 2rem);text-align:center;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (min-width:600px){
+  .product-grid{grid-template-columns:repeat(3,1fr);gap:1rem}
+  .level-cards{grid-template-columns:repeat(3,1fr)}
+  .trust{grid-template-columns:repeat(4,1fr)}
+  .notation-grid{grid-template-columns:repeat(4,1fr)}
+  .form-row.two{grid-template-columns:1fr 1fr}
+  .product-actions{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .bottom-nav{display:none}
+  .main-nav{display:flex;gap:.25rem}
+  .toast{bottom:24px}
+  .hero{padding:4rem 0}
+  .hero-grid{grid-template-columns:1.2fr .8fr}
+  .section{padding:3.5rem 0}
+  .lead-box{padding:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .lesson-body{grid-template-columns:300px 1fr;align-items:start}
+  .lesson-body .short{position:sticky;top:calc(var(--header-h) + 80px)}
+  .shop-layout{grid-template-columns:260px 1fr;align-items:start}
+  .filters{position:sticky;top:calc(var(--header-h) + 20px)}
+  .filters summary{pointer-events:none}
+  .filters summary::after{display:none}
+  .about-grid{grid-template-columns:1.2fr .8fr}
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+  .cta-band{grid-template-columns:1fr auto;padding:2rem 2.5rem}
+  .fit-list{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#trang-chu" class="logo" aria-label="[TÊN KÊNH] – Trang chủ">
+      <svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#1B1B2F"/><rect x="2" y="2" width="8" height="8" rx="2" fill="#E53935"/><rect x="11" y="2" width="8" height="8" rx="2" fill="#FDD835"/><rect x="20" y="2" width="8" height="8" rx="2" fill="#43A047"/><rect x="2" y="11" width="8" height="8" rx="2" fill="#1E88E5"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#fff"/><rect x="20" y="11" width="8" height="8" rx="2" fill="#FB8C00"/><rect x="2" y="20" width="8" height="8" rx="2" fill="#FDD835"/><rect x="11" y="20" width="8" height="8" rx="2" fill="#43A047"/><rect x="20" y="20" width="8" height="8" rx="2" fill="#E53935"/></svg>
+      <span>[TÊN KÊNH]</span>
+    </a>
+    <nav class="main-nav" aria-label="Menu chính">
+      <a href="#trang-chu" data-nav="trang-chu">Trang chủ</a>
+      <a href="#huong-dan" data-nav="huong-dan">Hướng dẫn</a>
+      <a href="#cua-hang" data-nav="cua-hang">Cửa hàng</a>
+      <a href="#gioi-thieu" data-nav="gioi-thieu">Giới thiệu</a>
+      <a href="#lien-he" data-nav="lien-he">Liên hệ</a>
+    </nav>
+    <button class="icon-btn" type="button" data-open-cart aria-label="Mở giỏ hàng">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2.6l2.4 12h11l2-8.5H6.2"/></svg>
+      <span class="cart-count" data-cart-count data-zero="true" aria-live="polite">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ================= TRANG CHỦ ================= -->
+<section id="trang-chu" class="page" data-title="[TÊN KÊNH] – Học giải Rubik qua video ngắn & Shop Rubik chính hãng" data-desc="Học giải Rubik 3x3 từ con số 0 trong 7 ngày qua video Shorts tiếng Việt. Shop Rubik nam châm QiYi, MoYu, GAN – giao toàn quốc, COD.">
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">▶ Kênh YouTube Shorts dạy Rubik</span>
+        <h1>Giải được Rubik trong <span class="hl">7 ngày</span>, mỗi ngày chỉ 60 giây xem video</h1>
+        <p class="lead">Chào bạn, mình là <strong>[TÊN KÊNH]</strong>. Mình biến những công thức Rubik "khó nhằn" thành video ngắn, dễ hiểu, xem là làm theo được ngay, từ người mới tinh đến CFOP thi đấu.</p>
+        <div class="hero-cta">
+          <a href="#huong-dan" class="btn btn-red">🎓 Học giải Rubik</a>
+          <a href="#cua-hang" class="btn btn-yellow">🛒 Mua Rubik</a>
+        </div>
+        <div class="stats">
+          <div class="stat" style="--c:var(--red)"><b>[SỐ SUB]+</b><span>người theo dõi</span></div>
+          <div class="stat" style="--c:var(--blue)"><b>[SỐ VIDEO]+</b><span>video Shorts</span></div>
+          <div class="stat" style="--c:var(--green)"><b>7 ngày</b><span>giải được 3x3</span></div>
+        </div>
+      </div>
+      <div class="hero-art" id="hero-cube" aria-hidden="true"></div>
+    </div>
+    <div class="container trust">
+      <div>🚚 Giao toàn quốc</div>
+      <div>💵 Nhận hàng mới trả tiền</div>
+      <div>🔁 Đổi lỗi trong 7 ngày</div>
+      <div>💬 Hỗ trợ học qua Zalo</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="container">
+      <h2 class="section-title">Học theo cấp độ</h2>
+      <p class="lead">Chọn đúng trình độ, học đúng thứ bạn cần, không bị "ngợp".</p>
+      <div class="level-cards">
+        <a class="card level-card" href="#bai-1" style="--c:var(--green)">
+          <span class="tag">Người mới</span>
+          <h3>Giải Rubik 3x3 bằng 7 bước</h3>
+          <p class="muted">Chưa từng giải? Bắt đầu ở đây. Chỉ cần nhớ khoảng 6 công thức ngắn.</p>
+        </a>
+        <a class="card level-card" href="#bai-2" style="--c:var(--orange)">
+          <span class="tag">Trung cấp</span>
+          <h3>4 bước tầng cuối, giải dưới 1 phút</h3>
+          <p class="muted">Đã giải được? Học 2-look OLL &amp; PLL để nhanh gấp đôi.</p>
+        </a>
+        <a class="card level-card" href="#bai-3" style="--c:var(--blue)">
+          <span class="tag">CFOP</span>
+          <h3>F2L trực giác: 4 trường hợp gốc</h3>
+          <p class="muted">Bước đầu tiên để xuống dưới 30 giây như dân thi đấu.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:0">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap">
+        <div>
+          <h2 class="section-title">Sản phẩm nổi bật</h2>
+          <p class="lead" style="margin-bottom:1rem">Những mẫu mình dùng trong video, đã test kỹ.</p>
+        </div>
+        <a href="#cua-hang" class="btn btn-ghost btn-sm" style="margin-bottom:1rem">Xem tất cả →</a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:0" id="nhan-pdf">
+    <div class="container">
+      <div class="lead-box">
+        <div>
+          <h2>🎁 Nhận miễn phí PDF "Bảng công thức Rubik 7 bước"</h2>
+          <p class="muted">Bản in A4 gọn trong 1 trang, dán ngay cạnh bàn học. Kèm lịch luyện 7 ngày, mỗi ngày 15 phút.</p>
+          <ul>
+            <li>Đủ công thức cho người mới, có hình minh họa</li>
+            <li>Lịch luyện tập 7 ngày chi tiết</li>
+            <li>Mẹo vượt qua bước 5, bước làm nhiều người bỏ cuộc nhất</li>
+          </ul>
+        </div>
+        <form id="subscribe-form" novalidate>
+          <div class="field">
+            <label for="sub-name" style="color:#fff">Tên của bạn</label>
+            <input class="input" id="sub-name" name="name" type="text" autocomplete="given-name" placeholder="VD: Minh Anh">
+          </div>
+          <div class="field">
+            <label for="sub-email" style="color:#fff">Email nhận PDF <span aria-hidden="true">*</span></label>
+            <input class="input" id="sub-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="ban@gmail.com" required>
+            <small class="err">Vui lòng nhập email hợp lệ.</small>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-yellow btn-block" type="submit">Gửi PDF cho tôi →</button>
+          <p class="muted" style="font-size:.8rem;margin:.6rem 0 0">Không spam. Bạn có thể hủy đăng ký bất cứ lúc nào.</p>
+          <div class="form-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Mỗi ngày 1 video Rubik mới trên YouTube Shorts</h2>
+          <p style="margin:.4rem 0 0">Theo dõi kênh để không bỏ lỡ mẹo, công thức và minigame tặng Rubik.</p>
+        </div>
+        <a class="btn btn-yellow" data-link="youtube" target="_blank" rel="noopener">▶ Theo dõi kênh</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HƯỚNG DẪN ================= -->
+<section id="huong-dan" class="page" data-title="Hướng dẫn giải Rubik 3x3: người mới, 4LLL, CFOP | [TÊN KÊNH]" data-desc="Bài học giải Rubik theo cấp độ: phương pháp 7 bước cho người mới, 4 bước tầng cuối (2-look OLL/PLL), F2L trực giác CFOP, kèm video Shorts và công thức.">
+  <div class="section">
+    <div class="container">
+      <h1>Hướng dẫn giải Rubik</h1>
+      <p class="lead">Mỗi bài có video Shorts, các bước viết rõ ràng và gợi ý Rubik phù hợp. Cầm Rubik lên và làm theo nhé!</p>
+
+      <details class="card notation">
+        <summary>📖 Ký hiệu công thức (đọc trước khi học)</summary>
+        <p class="muted" style="margin-top:.8rem">Nhìn thẳng vào mặt trước. Chữ cái = xoay mặt đó <strong>90° theo chiều kim đồng hồ</strong> (khi nhìn thẳng vào mặt đó).</p>
+        <div class="notation-grid">
+          <div><code>R</code> mặt Phải</div>
+          <div><code>L</code> mặt Trái</div>
+          <div><code>U</code> mặt Trên</div>
+          <div><code>D</code> mặt Dưới</div>
+          <div><code>F</code> mặt Trước</div>
+          <div><code>B</code> mặt Sau</div>
+          <div><code>R'</code> dấu phẩy = ngược chiều</div>
+          <div><code>U2</code> số 2 = xoay 180°</div>
+          <div><code>f</code> chữ thường = 2 lớp</div>
+          <div><code>M</code> lớp giữa (theo L)</div>
+        </div>
+      </details>
+
+      <div class="tabs" role="toolbar" aria-label="Lọc bài học theo cấp độ">
+        <button class="tab" type="button" data-level="all" aria-pressed="true">Tất cả</button>
+        <button class="tab" type="button" data-level="nguoi-moi" aria-pressed="false">🟢 Người mới</button>
+        <button class="tab" type="button" data-level="trung-cap" aria-pressed="false">🟠 Trung cấp</button>
+        <button class="tab" type="button" data-level="cfop" aria-pressed="false">🔵 CFOP</button>
+      </div>
+
+      <!-- ===== BÀI 1 ===== -->
+      <article class="lesson" id="bai-1" data-level="nguoi-moi" data-products="p1,p2">
+        <header class="lesson-head">
+          <span class="level-badge">Người mới</span>
+          <h2>Bài 1: Giải Rubik 3x3 cho người mới, phương pháp 7 bước</h2>
+          <p class="lesson-meta"><span>⏱ 7 ngày × 15 phút</span><span>🧠 6 công thức</span><span>🎯 Giải được lần đầu tiên</span></p>
+        </header>
+        <div class="lesson-body">
+          <div class="short" data-yt="VIDEO_ID_1" data-title="Giải Rubik 3x3 trong 7 bước"></div>
+          <div class="lesson-content">
+            <ol class="steps">
+              <li><h3>Dấu cộng trắng</h3>
+                <p>Đưa 4 viên cạnh có màu trắng quanh tâm trắng để tạo hình dấu cộng. Màu thứ hai của mỗi cạnh phải <strong>trùng với tâm của mặt bên</strong>. Làm xong, lật Rubik để <strong>mặt trắng xuống dưới</strong>.</p>
+                <div class="tip">💡 Bước này không cần công thức. Hãy thử, sai thì làm lại, tay sẽ tự quen.</div></li>
+              <li><h3>4 góc trắng (hoàn thành tầng 1)</h3>
+                <p>Tìm một góc có màu trắng ở tầng trên, xoay <code>U</code> để đưa nó lên <strong>ngay phía trên vị trí cần về</strong> (góc trên-phải-trước). Lặp lại công thức đến khi góc vào đúng chỗ:</p>
+                <span class="alg">R U R' U'</span></li>
+              <li><h3>Tầng 2: 4 viên cạnh giữa</h3>
+                <p>Tìm cạnh ở tầng trên <strong>không có màu vàng</strong>, xoay <code>U</code> để màu mặt bên của nó trùng tâm mặt trước. Nếu màu trên đỉnh trùng tâm bên phải, đưa sang phải:</p>
+                <span class="alg">U R U' R' U' F' U F</span>
+                <p style="margin-top:.5rem">Nếu cần đưa sang trái:</p>
+                <span class="alg">U' L' U L U F U' F'</span></li>
+              <li><h3>Dấu cộng vàng</h3>
+                <p>Nhìn mặt vàng ở trên: nếu là <strong>chấm</strong>, <strong>chữ L</strong> (đặt ở góc sau-trái) hoặc <strong>đường ngang</strong>, làm công thức dưới đây, lặp lại tới khi có dấu cộng:</p>
+                <span class="alg">F R U R' U' F'</span></li>
+              <li><h3>Đưa cạnh vàng về đúng chỗ</h3>
+                <p>Xoay <code>U</code> để có 2 cạnh đúng màu với tâm bên. Đặt 2 cạnh đúng đó ở <strong>phía sau và bên phải</strong>, rồi làm:</p>
+                <span class="alg">R U R' U R U2 R' U</span></li>
+              <li><h3>Đưa góc vàng về đúng vị trí</h3>
+                <p>Tìm một góc đã đúng vị trí (chưa cần đúng hướng), đặt nó ở <strong>trên-phải-trước</strong>. Lặp lại tới khi cả 4 góc đúng chỗ:</p>
+                <span class="alg">U R U' L' U R' U' L</span></li>
+              <li><h3>Xoay góc vàng, hoàn thành!</h3>
+                <p>Đặt góc chưa đúng ở <strong>trên-phải-trước</strong>, lặp lại công thức tới khi màu vàng hướng lên. Sau đó <strong>chỉ xoay <code>U</code></strong> để đưa góc tiếp theo vào vị trí đó.</p>
+                <span class="alg">R' D' R D</span>
+                <div class="tip">⚠️ Giữa chừng Rubik trông như "rối tung". Đừng hoảng, cũng đừng xoay cả khối Rubik! Cứ làm tiếp, mọi thứ sẽ về chỗ.</div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="fit-box" aria-label="Rubik phù hợp cho bài này">
+          <h3>🧩 Rubik phù hợp cho bài này</h3>
+          <div class="fit-list" data-fit
+               data-why-p1="Nam châm giúp xoay êm, không kẹt: rất hợp người mới"
+               data-why-p2="Muốn nâng cấp ngay để sau này luyện nhanh"></div>
+        </aside>
+      </article>
+
+      <!-- ===== BÀI 2 ===== -->
+      <article class="lesson" id="bai-2" data-level="trung-cap" data-products="p2,p3">
+        <header class="lesson-head">
+          <span class="level-badge">Trung cấp</span>
+          <h2>Bài 2: 4 bước tầng cuối (4LLL), giải dưới 1 phút</h2>
+          <p class="lesson-meta"><span>⏱ 2–3 tuần luyện</span><span>🧠 2-look OLL + 2-look PLL</span><span>🎯 Dưới 60 giây</span></p>
+        </header>
+        <div class="lesson-body">
+          <div class="short" data-yt="VIDEO_ID_2" data-title="4 bước tầng cuối – dưới 1 phút"></div>
+          <div class="lesson-content">
+            <p>Bạn đã giải xong 2 tầng đầu? Thay vì 4 bước tầng cuối "chậm" của phương pháp người mới, hãy học <strong>4LLL</strong>: định hướng mặt vàng bằng 2 bước (OLL), rồi hoán vị bằng 2 bước (PLL).</p>
+            <ol class="steps">
+              <li><h3>OLL cạnh: tạo dấu cộng vàng nhanh hơn</h3>
+                <ul class="alg-list">
+                  <li><b>Đường ngang</b><span class="alg">F R U R' U' F'</span></li>
+                  <li><b>Chữ L (đặt ở góc sau-trái)</b><span class="alg">f R U R' U' f'</span></li>
+                  <li><b>Chấm</b>: làm công thức đường ngang, rồi công thức chữ L</li>
+                </ul></li>
+              <li><h3>OLL góc: làm vàng toàn bộ mặt trên</h3>
+                <p><strong>Cách tối giản:</strong> chỉ cần <em>Sune</em>, lặp 1–3 lần.</p>
+                <ul class="alg-list">
+                  <li><b>Sune</b> (1 góc vàng hướng lên, hình "con cá": đặt góc đó ở trước-trái)<span class="alg">R U R' U R U2 R'</span></li>
+                  <li><b>Anti-Sune</b> (đảo chiều của Sune)<span class="alg">R U2 R' U' R U' R'</span></li>
+                </ul>
+                <div class="tip">💡 0 góc vàng hướng lên: xoay <code>U</code> để góc trước-trái có sticker vàng ở <strong>mặt trái</strong>. 2 góc vàng: xoay để góc trước-trái có sticker vàng ở <strong>mặt trước</strong>. Rồi làm Sune và đánh giá lại.</div></li>
+              <li><h3>PLL góc: đưa 4 góc về đúng chỗ</h3>
+                <p>Tìm <strong>"đèn pha"</strong>: 2 góc cùng màu trên một mặt bên.</p>
+                <ul class="alg-list">
+                  <li><b>Có đèn pha</b>: đặt đèn pha ở <strong>bên trái</strong>, làm T-perm<span class="alg">R U R' U' R' F R2 U' R' U' R U R' F'</span></li>
+                  <li><b>Không có đèn pha</b> (đổi chéo): Y-perm<span class="alg">F R U' R' U' R U R' F' R U R' U' R' F R F'</span></li>
+                </ul></li>
+              <li><h3>PLL cạnh: hoàn thành!</h3>
+                <ul class="alg-list">
+                  <li><b>Ua</b> (mặt đã xong đặt phía sau)<span class="alg">R U' R U R U R U' R' U' R2</span></li>
+                  <li><b>Ub</b> (mặt đã xong đặt phía sau)<span class="alg">R2 U R U R' U' R' U' R' U R'</span></li>
+                  <li><b>H</b> (đổi 2 cặp cạnh đối diện)<span class="alg">M2 U M2 U2 M2 U M2</span></li>
+                  <li><b>Z</b> (đổi 2 cặp cạnh kề nhau)<span class="alg">M' U M2 U M2 U M' U2 M2</span></li>
+                </ul>
+                <div class="tip">💡 Làm Ua mà chưa xong? Làm thêm Ua lần nữa (hoặc dùng Ub). Có thể cần xoay <code>U</code> ở cuối để khớp các mặt.</div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="fit-box" aria-label="Rubik phù hợp cho bài này">
+          <h3>🧩 Rubik phù hợp cho bài này</h3>
+          <div class="fit-list" data-fit
+               data-why-p2="Cắt góc tốt, xoay nhanh: lý tưởng để luyện 4LLL"
+               data-why-p3="Speedcube cao cấp khi bạn nghiêm túc xuống dưới 40 giây"></div>
+        </aside>
+      </article>
+
+      <!-- ===== BÀI 3 ===== -->
+      <article class="lesson" id="bai-3" data-level="cfop" data-products="p3,p2">
+        <header class="lesson-head">
+          <span class="level-badge">CFOP</span>
+          <h2>Bài 3: F2L trực giác, 4 trường hợp gốc của CFOP</h2>
+          <p class="lesson-meta"><span>⏱ 3–4 tuần luyện</span><span>🧠 Hiểu, không học vẹt</span><span>🎯 Hướng tới dưới 30 giây</span></p>
+        </header>
+        <div class="lesson-body">
+          <div class="short" data-yt="VIDEO_ID_3" data-title="F2L trực giác – 4 trường hợp gốc"></div>
+          <div class="lesson-content">
+            <p><strong>CFOP</strong> = <em>Cross</em> (dấu cộng) → <em>F2L</em> (giải 2 tầng đầu cùng lúc) → <em>OLL</em> → <em>PLL</em>. F2L là phần "ăn" nhiều thời gian nhất, nên tối ưu ở đây mang lại hiệu quả lớn nhất.</p>
+            <p>Quy ước: dấu cộng trắng ở <strong>dưới</strong>, ta giải khe <strong>phải-trước</strong>. Mỗi khe cần ghép <strong>1 góc trắng + 1 cạnh</strong> thành cặp rồi đưa vào cùng lúc.</p>
+            <ol class="steps">
+              <li><h3>Cặp đã ghép, cạnh nằm bên phải</h3>
+                <p>Góc ở trên-phải-trước, <strong>mặt trắng hướng ra trước</strong>; cạnh nằm ngay bên phải trên đỉnh và khớp màu với góc:</p>
+                <span class="alg">U R U' R'</span></li>
+              <li><h3>Cặp đã ghép, cạnh nằm phía trước (đối xứng)</h3>
+                <p>Góc ở trên-phải-trước, <strong>mặt trắng hướng sang phải</strong>; cạnh nằm ở phía trước trên đỉnh và khớp màu:</p>
+                <span class="alg">U' F' U F</span></li>
+              <li><h3>Cặp tách, cạnh ở phía sau</h3>
+                <p>Góc ở trên-phải-trước, <strong>trắng hướng sang phải</strong>; cạnh ở phía sau tầng trên, màu trên đỉnh của góc và của cạnh <strong>giống nhau</strong>:</p>
+                <span class="alg">R U R'</span></li>
+              <li><h3>Cặp tách, cạnh ở bên trái (đối xứng)</h3>
+                <p>Góc ở trên-phải-trước, <strong>trắng hướng ra trước</strong>; cạnh ở bên trái tầng trên, màu trên đỉnh giống nhau:</p>
+                <span class="alg">F' U' F</span></li>
+              <li><h3>Mọi trường hợp khác → đưa về 4 trường hợp trên</h3>
+                <p>Dùng <code>R U R'</code>, <code>R U' R'</code> (hoặc bản đối xứng với F) để <strong>tách hoặc dời</strong> góc và cạnh lên tầng trên, xoay <code>U</code> để chúng rơi vào 1 trong 4 dạng gốc, rồi chèn vào.</p>
+                <div class="tip">🚀 Bí quyết tăng tốc: <strong>xoay chậm nhưng không dừng</strong>. Trong lúc chèn cặp này, mắt đã tìm cặp tiếp theo (look-ahead). Hạn chế xoay cả khối Rubik.</div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="fit-box" aria-label="Rubik phù hợp cho bài này">
+          <h3>🧩 Rubik phù hợp cho bài này</h3>
+          <div class="fit-list" data-fit
+               data-why-p3="Xoay nhẹ, chính xác: hỗ trợ look-ahead và finger trick"
+               data-why-p2="Lựa chọn tiết kiệm nhưng vẫn đủ tốt cho CFOP"></div>
+        </aside>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CỬA HÀNG ================= -->
+<section id="cua-hang" class="page" data-title="Cửa hàng Rubik nam châm QiYi, MoYu, GAN – giá tốt, COD | [TÊN KÊNH]" data-desc="Mua Rubik 2x2, 3x3, 4x4, Pyraminx chính hãng QiYi, MoYu, GAN. Miễn phí ship đơn từ 299.000đ, COD toàn quốc, đổi lỗi 7 ngày.">
+  <div class="section">
+    <div class="container">
+      <h1>Cửa hàng Rubik</h1>
+      <p class="lead">Mẫu nào cũng được mình tự xoay thử trước khi đưa lên shop. Miễn phí ship cho đơn từ <strong>299.000đ</strong>.</p>
+      <div class="shop-layout">
+        <details class="filters" id="filters" open>
+          <summary>🎛️ Bộ lọc</summary>
+          <div class="filters-body">
+            <fieldset>
+              <legend>Loại</legend>
+              <div class="chips" data-filter="type"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Hãng</legend>
+              <div class="chips" data-filter="brand"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Giá</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="price" value="all" checked><span>Tất cả</span></label>
+                <label class="chip"><input type="radio" name="price" value="0-100000"><span>Dưới 100k</span></label>
+                <label class="chip"><input type="radio" name="price" value="100000-200000"><span>100k – 200k</span></label>
+                <label class="chip"><input type="radio" name="price" value="200000-99999999"><span>Trên 200k</span></label>
+              </div>
+            </fieldset>
+            <button type="button" class="btn btn-ghost btn-sm btn-block" id="clear-filters">Xóa bộ lọc</button>
+          </div>
+        </details>
+        <div>
+          <div class="shop-toolbar">
+            <label class="sr-only" for="search">Tìm sản phẩm</label>
+            <input class="input" id="search" type="search" placeholder="🔍 Tìm Rubik…" autocomplete="off">
+            <label class="sr-only" for="sort">Sắp xếp</label>
+            <select class="input" id="sort" style="flex:0 1 170px">
+              <option value="featured">Nổi bật</option>
+              <option value="price-asc">Giá tăng dần</option>
+              <option value="price-desc">Giá giảm dần</option>
+              <option value="name">Tên A–Z</option>
+            </select>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+          <div class="product-grid" id="product-grid"></div>
+          <noscript><p>Vui lòng bật JavaScript để xem sản phẩm và đặt hàng, hoặc nhắn Zalo cho shop.</p></noscript>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GIỚI THIỆU ================= -->
+<section id="gioi-thieu" class="page" data-title="Giới thiệu kênh [TÊN KÊNH] – Dạy giải Rubik bằng video ngắn" data-desc="Câu chuyện của kênh [TÊN KÊNH]: dạy giải Rubik bằng video ngắn tiếng Việt, giúp người mới giải được Rubik trong 7 ngày.">
+  <div class="section">
+    <div class="container about-grid">
+      <div>
+        <h1>Xin chào, mình là [TÊN KÊNH] 👋</h1>
+        <p class="lead">Mình từng mất cả tháng mới giải được Rubik lần đầu, vì video hướng dẫn thì dài, công thức thì rối. Nên mình làm kênh này với một mục tiêu đơn giản:</p>
+        <p style="font-size:1.25rem;font-weight:900;border-left:6px solid var(--red);padding-left:1rem">"Ai cũng có thể giải được Rubik, chỉ cần được hướng dẫn đúng cách và đủ ngắn để không bỏ cuộc."</p>
+        <p>Mỗi video Shorts trên kênh chỉ dạy <strong>một ý</strong>, trong vòng 60 giây. Xem xong là làm theo được ngay. Website này gom các video thành lộ trình hoàn chỉnh, từ người mới đến CFOP, kèm những mẫu Rubik mình đã dùng và tin tưởng.</p>
+        <h2 class="section-title" style="margin-top:2rem">Điều mình cam kết</h2>
+        <div class="value-list">
+          <div class="value"><span class="ico" style="--c:#E8F5E9">🎯</span><div><b>Cam kết "7 ngày giải được"</b><p class="muted" style="margin:0">Mua combo cho người mới mà sau 7 ngày vẫn chưa giải được? Mình gọi video hỗ trợ 1-1 cho bạn.</p></div></div>
+          <div class="value"><span class="ico" style="--c:#E3F2FD">✅</span><div><b>Hàng chính hãng, tự tay test</b><p class="muted" style="margin:0">Không bán Rubik trôi nổi xoay rít. Mẫu nào cũng được xoay thử trước khi lên kệ.</p></div></div>
+          <div class="value"><span class="ico" style="--c:#FFF3C4">💬</span><div><b>Hỗ trợ trọn đời qua Zalo</b><p class="muted" style="margin:0">Kẹt bước nào cứ nhắn. Cộng đồng học viên luôn sẵn sàng giúp nhau.</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="text-align:center">
+          <div id="about-cube" style="max-width:200px;margin:0 auto 1rem" aria-hidden="true"></div>
+          <h2 style="font-size:1.3rem">Kênh trong vài con số</h2>
+          <div class="stats" style="grid-template-columns:1fr 1fr">
+            <div class="stat" style="--c:var(--red)"><b>[SỐ SUB]+</b><span>người theo dõi</span></div>
+            <div class="stat" style="--c:var(--blue)"><b>[SỐ VIEW]</b><span>lượt xem / video</span></div>
+            <div class="stat" style="--c:var(--green)"><b>[SỐ VIDEO]+</b><span>video hướng dẫn</span></div>
+            <div class="stat" style="--c:var(--orange)"><b>[KỶ LỤC]</b><span>kỷ lục 3x3 của mình</span></div>
+          </div>
+          <a class="btn btn-red btn-block" style="margin-top:1rem" data-link="youtube" target="_blank" rel="noopener">▶ Xem kênh YouTube</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIÊN HỆ ================= -->
+<section id="lien-he" class="page" data-title="Liên hệ [TÊN KÊNH] – Zalo, Facebook, YouTube" data-desc="Liên hệ [TÊN KÊNH] qua Zalo, Facebook, YouTube để được tư vấn chọn Rubik, hỗ trợ học giải và đặt hàng.">
+  <div class="section">
+    <div class="container">
+      <h1>Liên hệ</h1>
+      <p class="lead">Cần tư vấn chọn Rubik, hỏi về đơn hàng hay kẹt ở bước nào? Nhắn mình qua kênh tiện nhất cho bạn.</p>
+      <div class="contact-grid">
+        <div style="display:grid;gap:.8rem;align-content:start">
+          <a class="card contact-card" data-link="zalo" target="_blank" rel="noopener" style="--c:#0068FF">
+            <span class="ico">Zalo</span><div><b>Chat Zalo (nhanh nhất)</b><span data-text="zalo">Phản hồi trong 1 giờ · 8h–22h</span></div>
+          </a>
+          <a class="card contact-card" data-link="facebook" target="_blank" rel="noopener" style="--c:#1877F2">
+            <span class="ico">f</span><div><b>Facebook Fanpage</b><span>Nhắn tin, xem minigame và đánh giá</span></div>
+          </a>
+          <a class="card contact-card" data-link="youtube" target="_blank" rel="noopener" style="--c:#FF0000">
+            <span class="ico">▶</span><div><b>YouTube [TÊN KÊNH]</b><span>Video Shorts mới mỗi ngày</span></div>
+          </a>
+          <a class="card contact-card" data-link="email" style="--c:var(--ink)">
+            <span class="ico">@</span><div><b>Email</b><span data-text="email">hello@tenkenh.vn</span></div>
+          </a>
+          <p class="muted" style="font-size:.9rem">📍 TP. Hồ Chí Minh · Chỉ bán online, giao hỏa tốc nội thành.</p>
+        </div>
+        <div>
+          <form class="card" id="contact-form" novalidate>
+            <h2 style="font-size:1.25rem">Gửi lời nhắn</h2>
+            <div class="field"><label for="ct-name">Họ tên *</label><input class="input" id="ct-name" name="name" required autocomplete="name"><small class="err">Vui lòng nhập họ tên.</small></div>
+            <div class="field"><label for="ct-contact">SĐT hoặc email *</label><input class="input" id="ct-contact" name="contact" required><small class="err">Vui lòng nhập SĐT hoặc email.</small></div>
+            <div class="field"><label for="ct-msg">Nội dung *</label><textarea class="input" id="ct-msg" name="message" rows="4" required></textarea><small class="err">Vui lòng nhập nội dung.</small></div>
+            <button class="btn btn-blue btn-block" type="submit">Gửi lời nhắn</button>
+            <p class="muted" style="font-size:.8rem;margin:.6rem 0 0">Nội dung sẽ mở trong ứng dụng email của bạn.</p>
+          </form>
+        </div>
+      </div>
+
+      <h2 class="section-title" style="margin-top:2.5rem">Câu hỏi thường gặp</h2>
+      <div class="faq">
+        <details><summary>Người mới nên mua Rubik nào?</summary><p>Nên chọn Rubik 3x3 có nam châm như QiYi MS 3x3 hoặc MoYu RS3M V5: xoay êm, ít kẹt, giá dưới 150.000đ.</p></details>
+        <details><summary>Bao lâu thì giải được Rubik 3x3?</summary><p>Học theo Bài 1 (7 bước), mỗi ngày 15 phút, phần lớn người mới giải được trong 5–7 ngày.</p></details>
+        <details><summary>Shop có giao COD không? Phí ship bao nhiêu?</summary><p>Có. Giao toàn quốc, thanh toán khi nhận hàng hoặc chuyển khoản. Miễn phí ship cho đơn từ 299.000đ, dưới mức đó phí ship dự kiến 25.000đ.</p></details>
+        <details><summary>Chính sách đổi trả thế nào?</summary><p>Đổi mới trong 7 ngày nếu lỗi nhà sản xuất (nứt, thiếu nam châm, gãy lõi). Bảo hành lỗi kỹ thuật 30 ngày. Vui lòng quay video khi mở hàng.</p></details>
+        <details><summary>Bao lâu nhận được hàng?</summary><p>Nội thành TP.HCM 1–2 ngày (có giao hỏa tốc trong 2 giờ), các tỉnh khác 2–5 ngày.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h2>[TÊN KÊNH]</h2>
+      <p>Học giải Rubik qua video ngắn tiếng Việt và shop Rubik chính hãng cho người mới &amp; speedcuber.</p>
+    </div>
+    <div>
+      <h2>Học</h2>
+      <ul><li><a href="#bai-1">Người mới</a></li><li><a href="#bai-2">Trung cấp (4LLL)</a></li><li><a href="#bai-3">CFOP – F2L</a></li></ul>
+    </div>
+    <div>
+      <h2>Mua sắm</h2>
+      <ul><li><a href="#cua-hang">Cửa hàng</a></li><li><a href="#lien-he">Đổi trả &amp; bảo hành</a></li><li><a href="#nhan-pdf">PDF miễn phí</a></li></ul>
+    </div>
+    <div>
+      <h2>Kết nối</h2>
+      <ul><li><a data-link="youtube" target="_blank" rel="noopener">YouTube</a></li><li><a data-link="facebook" target="_blank" rel="noopener">Facebook</a></li><li><a data-link="zalo" target="_blank" rel="noopener">Zalo</a></li></ul>
+    </div>
+  </div>
+  <div class="container copyright">© <span id="year"></span> [TÊN KÊNH]. Giá sản phẩm có thể thay đổi theo thời điểm.</div>
+</footer>
+
+<!-- ================= BOTTOM NAV (mobile) ================= -->
+<nav class="bottom-nav" aria-label="Menu nhanh">
+  <a href="#trang-chu" data-nav="trang-chu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Trang chủ</a>
+  <a href="#huong-dan" data-nav="huong-dan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg>Học</a>
+  <a href="#cua-hang" data-nav="cua-hang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>Cửa hàng</a>
+  <button type="button" data-open-cart aria-label="Giỏ hàng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2.6l2.4 12h11l2-8.5H6.2"/></svg>Giỏ hàng<span class="cart-count" data-cart-count data-zero="true">0</span></button>
+  <a href="#lien-he" data-nav="lien-he"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>Liên hệ</a>
+</nav>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Giỏ hàng" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>🛒 Giỏ hàng</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Đóng giỏ hàng"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot" id="cart-foot"></div>
+</aside>
+
+<!-- ================= CHECKOUT ================= -->
+<dialog id="checkout" aria-labelledby="checkout-title">
+  <div class="dialog-inner">
+    <div class="dialog-head">
+      <h2 id="checkout-title">Thông tin đặt hàng</h2>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Đóng"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="order-summary" id="checkout-summary"></div>
+    <form id="order-form" novalidate>
+      <div class="field"><label for="od-name">Họ và tên *</label><input class="input" id="od-name" name="name" autocomplete="name" required><small class="err">Vui lòng nhập họ tên.</small></div>
+      <div class="field"><label for="od-phone">Số điện thoại *</label><input class="input" id="od-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" required><small class="err">Số điện thoại chưa đúng (VD: 0912345678).</small></div>
+      <div class="field"><label for="od-address">Địa chỉ nhận hàng *</label><textarea class="input" id="od-address" name="address" rows="2" autocomplete="street-address" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành" required></textarea><small class="err">Vui lòng nhập địa chỉ đầy đủ.</small></div>
+      <div class="field"><label for="od-note">Ghi chú (không bắt buộc)</label><input class="input" id="od-note" name="note" placeholder="VD: giao giờ hành chính, gói quà…"></div>
+      <fieldset class="field" style="border:0;padding:0;margin:0 0 1rem">
+        <legend style="font-weight:700;margin-bottom:.4rem">Phương thức thanh toán *</legend>
+        <div class="pay-options">
+          <label class="pay-option"><input type="radio" name="payment" value="cod" checked><span>💵 Thanh toán khi nhận hàng (COD)<small>Kiểm tra hàng rồi mới trả tiền</small></span></label>
+          <label class="pay-option"><input type="radio" name="payment" value="bank"><span>🏦 Chuyển khoản ngân hàng<small>Xác nhận đơn nhanh hơn, quét QR sau khi đặt</small></span></label>
+        </div>
+      </fieldset>
+      <div class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn-red btn-block" type="submit" id="order-submit">Đặt hàng</button>
+      <p class="muted" style="font-size:.8rem;margin:.6rem 0 0;text-align:center">Shop sẽ gọi/nhắn Zalo xác nhận đơn trong giờ làm việc.</p>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="success" aria-labelledby="success-title">
+  <div class="dialog-inner" style="text-align:center">
+    <div class="success-icon" aria-hidden="true">✓</div>
+    <h2 id="success-title">Đặt hàng thành công!</h2>
+    <p>Mã đơn của bạn: <span class="order-code" id="success-code"></span></p>
+    <div id="success-detail"></div>
+    <div style="display:grid;gap:.6rem;margin-top:1rem">
+      <button class="btn btn-blue" type="button" id="send-zalo">💬 Gửi đơn qua Zalo để xác nhận nhanh</button>
+      <button class="btn btn-ghost" type="button" data-close-dialog>Tiếp tục mua sắm</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   CẤU HÌNH – SỬA TẠI ĐÂY
+   ============================================================ */
+const CONFIG = {
+  channelName: "[TÊN KÊNH]",
+  siteUrl: "https://tenkenh.vn/",
+  zaloPhone: "0900000000",                       // SĐT Zalo (dùng cho link zalo.me)
+  facebookUrl: "https://facebook.com/tenkenh",
+  youtubeUrl: "https://youtube.com/@tenkenh",
+  email: "hello@tenkenh.vn",
+  freeShipThreshold: 299000,
+  shippingFee: 25000,
+  coupons: { SHORTS10: 0.10, CHAOBAN10: 0.10 },  // mã giảm giá: tỷ lệ %
+  bank: {                                        // để trống bankId nếu chưa muốn hiện QR
+    bankId: "",            // mã ngân hàng VietQR, VD: "VCB", "MB", "TCB", "ACB"
+    accountNo: "",         // số tài khoản
+    accountName: "",       // tên chủ tài khoản (IN HOA, không dấu)
+    bankName: "Ngân hàng của bạn"
+  },
+  // Endpoint nhận dữ liệu (VD: Google Apps Script Web App / Formspree / Make / n8n).
+  // Để trống: đơn hàng được lưu trên trình duyệt + khách gửi qua Zalo.
+  orderEndpoint: "",
+  subscribeEndpoint: "",
+  pdfUrl: ""               // link tải PDF công thức (Google Drive...), hiện sau khi đăng ký
+};
+
+/* ============================================================
+   DỮ LIỆU SẢN PHẨM MẪU (giá tham khảo – chỉnh theo giá thật)
+   ============================================================ */
+const PRODUCTS = [
+  { id:"p1", name:"QiYi MS 3x3 Nam Châm", brand:"QiYi", type:"3x3", price:89000, oldPrice:109000, badge:"Bán chạy", badgeClass:"", featured:1, n:3, seed:7, tint:"#FFE9E8",
+    desc:"Rubik 3x3 có sẵn nam châm, xoay êm và ổn định, không bị kẹt. Lựa chọn số 1 cho người mới bắt đầu." },
+  { id:"p2", name:"MoYu RS3M V5 Nam Châm", brand:"MoYu", type:"3x3", price:119000, oldPrice:0, badge:"Đáng tiền", badgeClass:"blue", featured:2, n:3, seed:21, tint:"#E3F2FD",
+    desc:"Bản nâng cấp nổi tiếng của MoYu: cắt góc tốt, nam châm vừa tay. Hợp để luyện xuống dưới 1 phút." },
+  { id:"p3", name:"GAN 356 M Lite", brand:"GAN", type:"3x3", price:379000, oldPrice:0, badge:"Cao cấp", badgeClass:"dark", featured:3, n:3, seed:45, tint:"#EDE7F6",
+    desc:"Speedcube chính hãng GAN có nam châm, xoay nhẹ, chính xác. Dành cho người luyện CFOP nghiêm túc." },
+  { id:"p4", name:"QiYi MS 2x2 Nam Châm", brand:"QiYi", type:"2x2", price:69000, oldPrice:0, badge:"Dễ học", badgeClass:"green", featured:0, n:2, seed:3, tint:"#E8F5E9",
+    desc:"Rubik 2x2 nhỏ gọn, học xong trong 1 buổi. Món quà khởi đầu hoàn hảo cho bé." },
+  { id:"p5", name:"MoYu Meilong 4x4 Nam Châm", brand:"MoYu", type:"4x4", price:129000, oldPrice:149000, badge:"", badgeClass:"", featured:0, n:4, seed:88, tint:"#FFF3E0",
+    desc:"Rubik 4x4 có nam châm, giá mềm, xoay mượt, ít kẹt. Thử thách tiếp theo sau khi chinh phục 3x3." },
+  { id:"p6", name:"MoYu Meilong Pyraminx", brand:"MoYu", type:"Pyraminx", price:79000, oldPrice:0, badge:"Mới", badgeClass:"green", featured:0, n:0, seed:12, tint:"#FFFDE7",
+    desc:"Kim tự tháp tam giác vui mắt, chỉ cần vài công thức là giải được. Đổi gió cực thú vị." }
+];
+
+/* ============================================================
+   TIỆN ÍCH
+   ============================================================ */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+const fmt = n => new Intl.NumberFormat("vi-VN").format(Math.round(n)) + "đ";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const byId = id => PRODUCTS.find(p => p.id === id);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+let toastTimer;
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+/* ============================================================
+   HÌNH RUBIK SVG (vẽ bằng code – không cần tải ảnh, cực nhẹ)
+   ============================================================ */
+const COLORS = ["#E53935", "#FB8C00", "#FDD835", "#43A047", "#1E88E5", "#FFFFFF"];
+function seeded(seed) { let s = seed * 9973 + 1; return () => (s = (s * 9301 + 49297) % 233280) / 233280; }
+function shade(hex, f) {
+  const n = parseInt(hex.slice(1), 16);
+  const r = Math.round(((n >> 16) & 255) * f), g = Math.round(((n >> 8) & 255) * f), b = Math.round((n & 255) * f);
+  return `rgb(${r},${g},${b})`;
+}
+function shrink(pts, k) {
+  const cx = pts.reduce((s, p) => s + p[0], 0) / pts.length, cy = pts.reduce((s, p) => s + p[1], 0) / pts.length;
+  return pts.map(([x, y]) => `${(cx + (x - cx) * k).toFixed(1)},${(cy + (y - cy) * k).toFixed(1)}`).join(" ");
+}
+function cubeSVG(n, seed, label) {
+  const rnd = seeded(seed), pick = () => COLORS[Math.floor(rnd() * 6)];
+  const faces = [
+    { o:[30,60],  u:[70,-40], v:[70,40], f:1 },    // trên
+    { o:[30,60],  u:[70,40],  v:[0,80],  f:.86 },  // trái
+    { o:[100,100],u:[70,-40], v:[0,80],  f:.72 }   // phải
+  ];
+  let cells = "";
+  faces.forEach(F => {
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+      const pts = [[i,j],[i+1,j],[i+1,j+1],[i,j+1]].map(([a,b]) => [F.o[0] + F.u[0]*a/n + F.v[0]*b/n, F.o[1] + F.u[1]*a/n + F.v[1]*b/n]);
+      cells += `<polygon points="${shrink(pts, .84)}" fill="${shade(pick(), F.f)}" stroke-linejoin="round"/>`;
+    }
+  });
+  return `<svg viewBox="0 0 200 200" role="img" aria-label="${esc(label || "Rubik")}"><polygon points="30,60 100,20 170,60 170,140 100,180 30,140" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="8" stroke-linejoin="round"/>${cells}</svg>`;
+}
+function pyraminxSVG(seed, label) {
+  const rnd = seeded(seed), pick = () => COLORS.slice(0, 5)[Math.floor(rnd() * 5)];
+  const A = [100,18], BL = [20,162], BM = [112,186], BR = [182,146];
+  const tri = (P, Q, R, f) => {
+    const n = 3, pt = (i, j) => [P[0] + (Q[0]-P[0])*i/n + (R[0]-P[0])*j/n, P[1] + (Q[1]-P[1])*i/n + (R[1]-P[1])*j/n];
+    let s = "";
+    for (let i = 0; i < n; i++) for (let j = 0; j < n - i; j++) {
+      s += `<polygon points="${shrink([pt(i,j), pt(i+1,j), pt(i,j+1)], .78)}" fill="${shade(pick(), f)}"/>`;
+      if (i + j < n - 1) s += `<polygon points="${shrink([pt(i+1,j), pt(i,j+1), pt(i+1,j+1)], .78)}" fill="${shade(pick(), f)}"/>`;
+    }
+    return s;
+  };
+  return `<svg viewBox="0 0 200 200" role="img" aria-label="${esc(label || "Pyraminx")}"><polygon points="${A} ${BL} ${BM} ${BR}" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="10" stroke-linejoin="round"/>${tri(A, BL, BM, .95)}${tri(A, BM, BR, .75)}</svg>`;
+}
+const productArt = p => p.type === "Pyraminx" ? pyraminxSVG(p.seed, p.name) : cubeSVG(p.n, p.seed, p.name);
+
+/* ============================================================
+   RENDER SẢN PHẨM
+   ============================================================ */
+function productCard(p) {
+  return `<article class="product">
+    ${p.badge ? `<span class="badge ${p.badgeClass}">${esc(p.badge)}</span>` : ""}
+    <div class="product-img" style="--tint:${p.tint}">${productArt(p)}</div>
+    <div class="product-body">
+      <span class="product-meta">${esc(p.brand)} · ${esc(p.type)}</span>
+      <h3>${esc(p.name)}</h3>
+      <p>${esc(p.desc)}</p>
+      <div class="price"><b>${fmt(p.price)}</b>${p.oldPrice ? `<s>${fmt(p.oldPrice)}</s>` : ""}</div>
+    </div>
+    <div class="product-actions">
+      <button class="btn btn-yellow btn-sm" type="button" data-add="${p.id}">+ Thêm giỏ</button>
+      <button class="btn btn-red btn-sm" type="button" data-buy="${p.id}">Mua ngay</button>
+    </div>
+  </article>`;
+}
+
+function renderFeatured() {
+  $("#featured-grid").innerHTML = PRODUCTS.filter(p => p.featured).sort((a, b) => a.featured - b.featured).map(productCard).join("");
+}
+
+function buildFilterChips() {
+  ["type", "brand"].forEach(key => {
+    const values = [...new Set(PRODUCTS.map(p => p[key]))];
+    $(`[data-filter="${key}"]`).innerHTML = values.map(v =>
+      `<label class="chip"><input type="checkbox" name="${key}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join("");
+  });
+}
+
+function renderShop() {
+  const types = $$('input[name="type"]:checked').map(i => i.value);
+  const brands = $$('input[name="brand"]:checked').map(i => i.value);
+  const priceVal = ($('input[name="price"]:checked') || {}).value || "all";
+  const q = $("#search").value.trim().toLowerCase();
+  const sort = $("#sort").value;
+  let list = PRODUCTS.filter(p => {
+    if (types.length && !types.includes(p.type)) return false;
+    if (brands.length && !brands.includes(p.brand)) return false;
+    if (priceVal !== "all") { const [min, max] = priceVal.split("-").map(Number); if (p.price < min || p.price >= max) return false; }
+    if (q && !(p.name + " " + p.desc + " " + p.brand + " " + p.type).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const sorters = {
+    "featured": (a, b) => (a.featured || 99) - (b.featured || 99),
+    "price-asc": (a, b) => a.price - b.price,
+    "price-desc": (a, b) => b.price - a.price,
+    "name": (a, b) => a.name.localeCompare(b.name, "vi")
+  };
+  list.sort(sorters[sort]);
+  $("#result-count").textContent = `${list.length} sản phẩm`;
+  $("#product-grid").innerHTML = list.length ? list.map(productCard).join("")
+    : `<div class="empty card" style="grid-column:1/-1"><p><strong>Không tìm thấy sản phẩm phù hợp 😢</strong></p><button class="btn btn-ghost btn-sm" type="button" onclick="clearFilters()">Xóa bộ lọc</button></div>`;
+}
+function clearFilters() {
+  $$('#filters input[type="checkbox"]').forEach(i => i.checked = false);
+  $('input[name="price"][value="all"]').checked = true;
+  $("#search").value = "";
+  renderShop();
+}
+
+/* "Rubik phù hợp cho bài này" */
+function renderFitBoxes() {
+  $$(".lesson").forEach(lesson => {
+    const box = $("[data-fit]", lesson);
+    const ids = (lesson.dataset.products || "").split(",").map(s => s.trim()).filter(Boolean);
+    box.innerHTML = ids.map(byId).filter(Boolean).map(p => `
+      <div class="fit-item">
+        <div class="thumb" style="--tint:${p.tint}">${productArt(p)}</div>
+        <div>
+          <h4>${esc(p.name)}</h4>
+          <p class="why">${esc(box.dataset["why" + p.id.charAt(0).toUpperCase() + p.id.slice(1)] || p.desc)}</p>
+          <div class="row"><b>${fmt(p.price)}</b><button class="btn btn-red btn-sm" type="button" data-buy="${p.id}">Mua ngay</button></div>
+        </div>
+      </div>`).join("");
+  });
+}
+
+/* ============================================================
+   VIDEO YOUTUBE SHORTS – tải iframe khi bấm (giúp trang nhẹ)
+   ============================================================ */
+function initShorts() {
+  $$(".short").forEach(box => {
+    const id = box.dataset.yt || "", title = box.dataset.title || "Video hướng dẫn";
+    const isPlaceholder = !id || id.startsWith("VIDEO_ID");
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "short-facade";
+    btn.setAttribute("aria-label", "Phát video: " + title);
+    btn.innerHTML = `${isPlaceholder ? "" : `<img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg" alt="" loading="lazy" decoding="async">`}
+      <span class="play" aria-hidden="true"></span><span class="yt-label">YouTube Shorts</span><strong>${esc(title)}</strong>`;
+    btn.addEventListener("click", () => {
+      if (isPlaceholder) {
+        if (!$(".short-note", box)) box.insertAdjacentHTML("beforeend", `<div class="short-note">🎬 Chưa gắn video. Thay <code>data-yt="${esc(id)}"</code> bằng ID Shorts của bạn.</div>`);
+        return;
+      }
+      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+    });
+    box.appendChild(btn);
+  });
+}
+
+/* ============================================================
+   GIỎ HÀNG
+   ============================================================ */
+let cart = store.get("rubik_cart", {});
+let coupon = store.get("rubik_coupon", "");
+function saveCart() { store.set("rubik_cart", cart); store.set("rubik_coupon", coupon); }
+function cartLines() { return Object.entries(cart).map(([id, qty]) => ({ p: byId(id), qty })).filter(l => l.p && l.qty > 0); }
+function totals() {
+  const lines = cartLines();
+  const subtotal = lines.reduce((s, l) => s + l.p.price * l.qty, 0);
+  const rate = CONFIG.coupons[coupon] || 0;
+  const discount = Math.round(subtotal * rate / 1000) * 1000;
+  const after = subtotal - discount;
+  const shipping = lines.length === 0 ? 0 : (after >= CONFIG.freeShipThreshold ? 0 : CONFIG.shippingFee);
+  return { lines, subtotal, discount, shipping, total: after + shipping, count: lines.reduce((s, l) => s + l.qty, 0) };
+}
+function addToCart(id, qty = 1, silent) {
+  const p = byId(id); if (!p) return;
+  cart[id] = Math.min(99, (cart[id] || 0) + qty);
+  saveCart(); renderCart();
+  if (!silent) toast(`Đã thêm "${p.name}" vào giỏ 🧩`);
+}
+function setQty(id, qty) {
+  if (qty <= 0) delete cart[id]; else cart[id] = Math.min(99, qty);
+  saveCart(); renderCart();
+}
+function renderCart() {
+  const t = totals();
+  $$("[data-cart-count]").forEach(el => { el.textContent = t.count; el.dataset.zero = t.count === 0; });
+  const items = $("#cart-items"), foot = $("#cart-foot");
+  if (!t.lines.length) {
+    items.innerHTML = `<div class="empty"><div style="font-size:3rem">🧩</div><p><strong>Giỏ hàng đang trống</strong></p><p class="muted">Chọn một con Rubik để bắt đầu hành trình nhé!</p><a href="#cua-hang" class="btn btn-yellow" data-close-cart>Đến cửa hàng</a></div>`;
+    foot.innerHTML = "";
+    return;
+  }
+  items.innerHTML = t.lines.map(({ p, qty }) => `
+    <div class="cart-item">
+      <div class="thumb" style="--tint:${p.tint}">${productArt(p)}</div>
+      <div>
+        <h3>${esc(p.name)}</h3>
+        <div class="qty" role="group" aria-label="Số lượng ${esc(p.name)}">
+          <button type="button" data-qty="${p.id}" data-d="-1" aria-label="Giảm">−</button><span>${qty}</span><button type="button" data-qty="${p.id}" data-d="1" aria-label="Tăng">+</button>
+        </div>
+        <button class="remove" type="button" data-remove="${p.id}">Xóa</button>
+      </div>
+      <b>${fmt(p.price * qty)}</b>
+    </div>`).join("");
+  const remain = Math.max(0, CONFIG.freeShipThreshold - (t.subtotal - t.discount));
+  const pct = Math.min(100, Math.round((t.subtotal - t.discount) / CONFIG.freeShipThreshold * 100));
+  foot.innerHTML = `
+    <div class="freeship">${remain > 0 ? `Mua thêm <b>${fmt(remain)}</b> để được miễn phí ship 🚚` : "🎉 Bạn được miễn phí vận chuyển!"}<div class="bar"><i style="width:${pct}%"></i></div></div>
+    <form class="coupon" id="coupon-form">
+      <label class="sr-only" for="coupon-input">Mã giảm giá</label>
+      <input class="input" id="coupon-input" placeholder="Mã giảm giá (VD: SHORTS10)" value="${esc(coupon)}" autocomplete="off">
+      <button class="btn btn-ghost btn-sm" type="submit">Áp dụng</button>
+    </form>
+    <div class="sum-row"><span>Tạm tính</span><span>${fmt(t.subtotal)}</span></div>
+    ${t.discount ? `<div class="sum-row" style="color:var(--green)"><span>Giảm giá (${esc(coupon)})</span><span>−${fmt(t.discount)}</span></div>` : ""}
+    <div class="sum-row"><span>Phí vận chuyển (dự kiến)</span><span>${t.shipping ? fmt(t.shipping) : "Miễn phí"}</span></div>
+    <div class="sum-row total"><span>Tổng cộng</span><span>${fmt(t.total)}</span></div>
+    <button class="btn btn-red btn-block" type="button" id="go-checkout" style="margin-top:.75rem">Đặt hàng →</button>`;
+}
+
+const drawer = $("#cart-drawer"), overlay = $("#overlay");
+let lastFocus = null;
+function openCart() {
+  lastFocus = document.activeElement;
+  drawer.classList.add("open"); overlay.classList.add("show");
+  drawer.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+  setTimeout(() => $("[data-close-cart]", drawer).focus(), 50);
+}
+function closeCart() {
+  drawer.classList.remove("open"); overlay.classList.remove("show");
+  drawer.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+  if (lastFocus && lastFocus.focus) lastFocus.focus();
+}
+
+/* ============================================================
+   ĐẶT HÀNG
+   ============================================================ */
+const checkoutDlg = $("#checkout"), successDlg = $("#success");
+let lastOrder = null;
+function openDialog(d) { if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open", ""); }
+function closeDialog(d) { if (typeof d.close === "function") d.close(); else d.removeAttribute("open"); }
+
+function openCheckout() {
+  const t = totals();
+  if (!t.lines.length) { toast("Giỏ hàng đang trống"); return; }
+  closeCart();
+  $("#checkout-summary").innerHTML = `
+    <ul>${t.lines.map(l => `<li><span>${esc(l.p.name)} × ${l.qty}</span><b>${fmt(l.p.price * l.qty)}</b></li>`).join("")}</ul>
+    ${t.discount ? `<div class="sum-row" style="color:var(--green)"><span>Giảm giá</span><span>−${fmt(t.discount)}</span></div>` : ""}
+    <div class="sum-row"><span>Phí vận chuyển</span><span>${t.shipping ? fmt(t.shipping) : "Miễn phí"}</span></div>
+    <div class="sum-row total"><span>Tổng thanh toán</span><span>${fmt(t.total)}</span></div>`;
+  const saved = store.get("rubik_customer", null);
+  if (saved) { const f = $("#order-form"); ["name", "phone", "address"].forEach(k => { if (!f[k].value) f[k].value = saved[k] || ""; }); }
+  openDialog(checkoutDlg);
+}
+
+function setFieldError(input, bad) {
+  input.closest(".field").classList.toggle("has-err", bad);
+  input.setAttribute("aria-invalid", bad ? "true" : "false");
+  return bad;
+}
+const normalizePhone = v => v.replace(/[\s.\-()]/g, "");
+const isVNPhone = v => /^(0|\+?84)(3|5|7|8|9)\d{8}$/.test(normalizePhone(v));
+
+function orderText(o) {
+  return [
+    `🧩 ĐƠN HÀNG ${o.code} – ${CONFIG.channelName}`,
+    `Khách: ${o.customer.name}`,
+    `SĐT: ${o.customer.phone}`,
+    `Địa chỉ: ${o.customer.address}`,
+    ...o.items.map(i => `- ${i.name} × ${i.qty} = ${fmt(i.price * i.qty)}`),
+    `Tạm tính: ${fmt(o.subtotal)}`,
+    o.discount ? `Giảm giá (${o.coupon}): −${fmt(o.discount)}` : "",
+    `Phí ship: ${o.shipping ? fmt(o.shipping) : "Miễn phí"}`,
+    `TỔNG: ${fmt(o.total)}`,
+    `Thanh toán: ${o.payment === "bank" ? "Chuyển khoản" : "COD"}`,
+    o.customer.note ? `Ghi chú: ${o.customer.note}` : ""
+  ].filter(Boolean).join("\n");
+}
+
+async function postJSON(url, data) {
+  // text/plain để tránh lỗi CORS preflight với Google Apps Script
+  await fetch(url, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) });
+}
+
+async function submitOrder(e) {
+  e.preventDefault();
+  const f = e.target;
+  if (f.company.value) return; // chống spam (honeypot)
+  const bad = [
+    setFieldError(f.name, f.name.value.trim().length < 2),
+    setFieldError(f.phone, !isVNPhone(f.phone.value)),
+    setFieldError(f.address, f.address.value.trim().length < 10)
+  ];
+  if (bad.some(Boolean)) { const first = f.querySelector('[aria-invalid="true"]'); if (first) first.focus(); return; }
+
+  const t = totals();
+  const now = new Date();
+  const code = "RB" + now.toISOString().slice(2, 10).replace(/-/g, "") + "-" + String(Math.floor(1000 + Math.random() * 9000));
+  const order = {
+    code, createdAt: now.toISOString(),
+    customer: { name: f.name.value.trim(), phone: normalizePhone(f.phone.value), address: f.address.value.trim(), note: f.note.value.trim() },
+    payment: f.payment.value,
+    items: t.lines.map(l => ({ id: l.p.id, name: l.p.name, price: l.p.price, qty: l.qty })),
+    subtotal: t.subtotal, discount: t.discount, coupon: t.discount ? coupon : "", shipping: t.shipping, total: t.total
+  };
+
+  const btn = $("#order-submit");
+  btn.disabled = true; btn.textContent = "Đang gửi đơn…";
+  try { if (CONFIG.orderEndpoint) await postJSON(CONFIG.orderEndpoint, order); }
+  catch (err) { console.warn("Không gửi được đơn tới endpoint:", err); }
+  btn.disabled = false; btn.textContent = "Đặt hàng";
+
+  const orders = store.get("rubik_orders", []); orders.push(order); store.set("rubik_orders", orders);
+  store.set("rubik_customer", { name: order.customer.name, phone: order.customer.phone, address: order.customer.address });
+  lastOrder = order;
+  cart = {}; coupon = ""; saveCart(); renderCart();
+  f.note.value = "";
+  closeDialog(checkoutDlg);
+  showSuccess(order);
+}
+
+function showSuccess(o) {
+  $("#success-code").textContent = o.code;
+  let html = `<p>Tổng thanh toán: <strong>${fmt(o.total)}</strong></p>`;
+  if (o.payment === "bank") {
+    const b = CONFIG.bank;
+    const hasQR = b.bankId && b.accountNo;
+    const qr = hasQR ? `https://img.vietqr.io/image/${encodeURIComponent(b.bankId)}-${encodeURIComponent(b.accountNo)}-compact2.png?amount=${o.total}&addInfo=${encodeURIComponent(o.code)}&accountName=${encodeURIComponent(b.accountName)}` : "";
+    html += `<div class="bank-box">
+      <strong>Chuyển khoản theo thông tin sau:</strong><br>
+      ${esc(b.bankName)}${b.accountNo ? ` · STK: <b>${esc(b.accountNo)}</b>` : ""}${b.accountName ? `<br>Chủ TK: <b>${esc(b.accountName)}</b>` : ""}<br>
+      Số tiền: <b>${fmt(o.total)}</b> · Nội dung: <b>${esc(o.code)}</b>
+      ${hasQR ? `<img src="${qr}" alt="Mã QR chuyển khoản đơn ${esc(o.code)}" loading="lazy">` : `<br><em>(Shop sẽ gửi số tài khoản qua Zalo)</em>`}
+    </div>`;
+  } else {
+    html += `<p class="muted">Bạn thanh toán khi nhận hàng. Shop sẽ liên hệ xác nhận đơn sớm nhất.</p>`;
+  }
+  $("#success-detail").innerHTML = html;
+  openDialog(successDlg);
+}
+
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch {
+    const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch {}
+    ta.remove(); return ok;
+  }
+}
+
+/* ============================================================
+   FORM ĐĂNG KÝ EMAIL & LIÊN HỆ
+   ============================================================ */
+async function submitSubscribe(e) {
+  e.preventDefault();
+  const f = e.target, msg = $(".form-msg", f);
+  if (f.website.value) return;
+  const email = f.email.value.trim();
+  if (setFieldError(f.email, !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))) { f.email.focus(); return; }
+  const btn = $('button[type="submit"]', f);
+  btn.disabled = true; btn.textContent = "Đang gửi…";
+  const data = { name: f.name.value.trim(), email, source: "website-pdf", createdAt: new Date().toISOString() };
+  try { if (CONFIG.subscribeEndpoint) await postJSON(CONFIG.subscribeEndpoint, data); } catch (err) { console.warn(err); }
+  const subs = store.get("rubik_subscribers", []); subs.push(data); store.set("rubik_subscribers", subs);
+  btn.disabled = false; btn.textContent = "Gửi PDF cho tôi →";
+  f.reset();
+  msg.className = "form-msg ok";
+  msg.innerHTML = `🎉 Cảm ơn ${esc(data.name || "bạn")}! Hãy kiểm tra hộp thư (cả mục Quảng cáo/Spam).` +
+    (CONFIG.pdfUrl ? ` Hoặc <a href="${esc(CONFIG.pdfUrl)}" target="_blank" rel="noopener" style="color:var(--yellow)">tải PDF ngay tại đây</a>.` : "");
+}
+
+function submitContact(e) {
+  e.preventDefault();
+  const f = e.target;
+  const bad = [
+    setFieldError(f.name, !f.name.value.trim()),
+    setFieldError(f.contact, !f.contact.value.trim()),
+    setFieldError(f.message, !f.message.value.trim())
+  ];
+  if (bad.some(Boolean)) return;
+  const body = `Họ tên: ${f.name.value.trim()}\nLiên hệ: ${f.contact.value.trim()}\n\n${f.message.value.trim()}`;
+  location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Liên hệ từ website " + CONFIG.channelName)}&body=${encodeURIComponent(body)}`;
+  toast("Đang mở ứng dụng email…");
+}
+
+/* ============================================================
+   ĐIỀU HƯỚNG (hash router) + SEO động
+   ============================================================ */
+const PAGES = $$(".page");
+const PAGE_IDS = PAGES.map(p => p.id);
+let currentLevel = "all";
+function setLevel(level) {
+  currentLevel = level;
+  $$(".tab").forEach(t => t.setAttribute("aria-pressed", t.dataset.level === level));
+  $$(".lesson").forEach(l => { l.hidden = !(level === "all" || l.dataset.level === level); });
+}
+function route() {
+  const hash = decodeURIComponent(location.hash.slice(1)) || "trang-chu";
+  let pageId = hash, scrollTarget = null;
+  if (!PAGE_IDS.includes(hash)) {
+    const el = document.getElementById(hash);
+    if (!el) pageId = "trang-chu";
+    else {
+      const page = el.closest(".page");
+      if (!page) return;                 // VD: #main (skip link) – giữ trang hiện tại
+      pageId = page.id; scrollTarget = el;
+    }
+  }
+  PAGES.forEach(p => p.classList.toggle("active", p.id === pageId));
+  $$("[data-nav]").forEach(a => { if (a.dataset.nav === pageId) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  const page = document.getElementById(pageId);
+  document.title = page.dataset.title || document.title;
+  const md = $('meta[name="description"]'); if (md && page.dataset.desc) md.setAttribute("content", page.dataset.desc);
+  if (scrollTarget) {
+    if (scrollTarget.classList.contains("lesson") && scrollTarget.hidden) setLevel("all");
+    requestAnimationFrame(() => scrollTarget.scrollIntoView({ behavior: "smooth", block: "start" }));
+  } else {
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+}
+
+/* JSON-LD cho sản phẩm (sinh từ dữ liệu PRODUCTS) */
+function injectProductSchema() {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Rubik bán chạy – " + CONFIG.channelName,
+    "itemListElement": PRODUCTS.map((p, i) => ({
+      "@type": "ListItem", "position": i + 1,
+      "item": {
+        "@type": "Product", "name": p.name, "description": p.desc, "sku": p.id,
+        "brand": { "@type": "Brand", "name": p.brand }, "category": "Rubik " + p.type,
+        "offers": { "@type": "Offer", "priceCurrency": "VND", "price": p.price, "availability": "https://schema.org/InStock", "url": CONFIG.siteUrl + "#cua-hang" }
+      }
+    }))
+  };
+  const s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(data);
+  document.head.appendChild(s);
+}
+
+/* ============================================================
+   KHỞI TẠO
+   ============================================================ */
+function initLinks() {
+  const links = {
+    zalo: "https://zalo.me/" + CONFIG.zaloPhone.replace(/\D/g, ""),
+    facebook: CONFIG.facebookUrl,
+    youtube: CONFIG.youtubeUrl,
+    email: "mailto:" + CONFIG.email
+  };
+  $$("[data-link]").forEach(a => { a.href = links[a.dataset.link] || "#"; });
+  $$('[data-text="email"]').forEach(el => el.textContent = CONFIG.email);
+  $$('[data-text="zalo"]').forEach(el => el.textContent = CONFIG.zaloPhone + " · Phản hồi trong 1 giờ (8h–22h)");
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-add],[data-buy],[data-qty],[data-remove],[data-open-cart],[data-close-cart],[data-close-dialog],#go-checkout,#send-zalo,.tab");
+  if (!t) return;
+  if (t.dataset.add) addToCart(t.dataset.add);
+  else if (t.dataset.buy) { addToCart(t.dataset.buy, 1, true); openCart(); }
+  else if (t.dataset.qty) setQty(t.dataset.qty, (cart[t.dataset.qty] || 0) + Number(t.dataset.d));
+  else if (t.dataset.remove) setQty(t.dataset.remove, 0);
+  else if (t.hasAttribute("data-open-cart")) openCart();
+  else if (t.hasAttribute("data-close-cart")) closeCart();
+  else if (t.hasAttribute("data-close-dialog")) closeDialog(t.closest("dialog"));
+  else if (t.id === "go-checkout") openCheckout();
+  else if (t.id === "send-zalo" && lastOrder) {
+    copyText(orderText(lastOrder)).then(ok => {
+      toast(ok ? "Đã sao chép đơn hàng. Dán vào Zalo để gửi shop nhé!" : "Hãy chụp màn hình đơn hàng và gửi qua Zalo");
+      window.open("https://zalo.me/" + CONFIG.zaloPhone.replace(/\D/g, ""), "_blank", "noopener");
+    });
+  }
+  else if (t.classList.contains("tab")) setLevel(t.dataset.level);
+});
+
+document.addEventListener("submit", e => {
+  if (e.target.id === "coupon-form") {
+    e.preventDefault();
+    const code = $("#coupon-input").value.trim().toUpperCase();
+    if (!code) { coupon = ""; saveCart(); renderCart(); return; }
+    if (CONFIG.coupons[code]) { coupon = code; saveCart(); renderCart(); toast(`Đã áp dụng mã ${code} 🎉`); }
+    else toast("Mã giảm giá không hợp lệ");
+  }
+});
+
+overlay.addEventListener("click", closeCart);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && drawer.classList.contains("open")) closeCart(); });
+[checkoutDlg, successDlg].forEach(d => d.addEventListener("click", e => { if (e.target === d) closeDialog(d); }));
+
+$("#order-form").addEventListener("submit", submitOrder);
+$("#subscribe-form").addEventListener("submit", submitSubscribe);
+$("#contact-form").addEventListener("submit", submitContact);
+$$("#order-form .input, #subscribe-form .input, #contact-form .input").forEach(i => i.addEventListener("input", () => {
+  if (i.getAttribute("aria-invalid") === "true") setFieldError(i, false);
+}));
+$("#filters").addEventListener("change", renderShop);
+$("#search").addEventListener("input", renderShop);
+$("#sort").addEventListener("change", renderShop);
+$("#clear-filters").addEventListener("click", clearFilters);
+
+// Trên mobile, thu gọn bộ lọc mặc định
+if (window.matchMedia("(max-width: 899px)").matches) $("#filters").removeAttribute("open");
+
+$("#hero-cube").innerHTML = cubeSVG(3, 5, "Rubik 3x3");
+$("#about-cube").innerHTML = cubeSVG(3, 42, "Rubik 3x3");
+$("#year").textContent = new Date().getFullYear();
+initLinks();
+renderFeatured();
+buildFilterChips();
+renderShop();
+renderFitBoxes();
+initShorts();
+renderCart();
+injectProductSchema();
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
